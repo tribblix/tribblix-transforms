@@ -1,0 +1,28 @@
+.TH "SOLARIS10" "7" "December 21, 2025" "Tribblix"
+.SH "NAME"
+solaris10 zone variant
+.SH DESCRIPTION
+The solaris10 zone brand in Tribblix allows you to emulate a Solaris
+10 installation in a zone.
+.LP
+You will first need to create an image, which is just a tarball
+of a Solaris 10 system. As an alternative, if you supply a Solaris 10
+ISO to install from, a basic image containing a minimal set of
+packages will be created for you.
+.LP
+The recommended way to create zones in Tribblix is to use the
+create-zone subcommand of the \fBzap\fR(1) utility.
+.LP
+For a solaris10 zone, specify the brand with \fB-t\fR and the image
+with \fB-I\fR as follows:
+.sp
+.in +2
+.nf
+\fBzap create-zone -t s10 -I /path/to/image ...\fR
+.fi
+.in -2
+.sp
+.SH SEE ALSO
+.BR zap (1),
+.BR brands (7),
+.BR zones (7)

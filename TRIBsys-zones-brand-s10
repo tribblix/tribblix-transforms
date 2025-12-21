@@ -1,3 +1,4 @@
 modify usr/lib/brand/solaris10/s10_boot s/ARCH32=i86/ARCH32=/
 modify usr/lib/brand/solaris10/s10_boot /availdevs/d
 add usr/lib/brand/solaris10/zap-upgrade owner=root group=bin mode=0755
+add usr/share/man/man7/solaris10.7 owner=root group=bin mode=0444

@@ -71,11 +71,7 @@ extern "C" {
  * as an unsigned entity because there is no way to define an eight bit
  * signed integral.
  */
-#if defined(_CHAR_IS_SIGNED)
-typedef signed char			int8_t;
-#else
 typedef signed char		int8_t;
-#endif
 typedef short			int16_t;
 typedef int			int32_t;
 #ifdef	_LP64
@@ -128,11 +124,7 @@ typedef	unsigned int		uintptr_t;
  * The following define the fastest integer types that can hold the
  * specified number of bits.
  */
-#if defined(_CHAR_IS_SIGNED)
-typedef char			int_fast8_t;
-#else
 typedef signed char		int_fast8_t;
-#endif
 typedef int			int_fast16_t;
 typedef int			int_fast32_t;
 #ifdef	_LP64
@@ -158,11 +150,7 @@ typedef unsigned long long	uint_fast64_t;
  * The following define the smallest integer types that can hold the
  * specified number of bits.
  */
-#if defined(_CHAR_IS_SIGNED)
-typedef char			int_least8_t;
-#else
 typedef signed char		int_least8_t;
-#endif
 typedef short			int_least16_t;
 typedef int			int_least32_t;
 #ifdef	_LP64

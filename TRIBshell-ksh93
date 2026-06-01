@@ -1,1 +1,5 @@
 rrmdir usr/share/doc
+linkdel usr/bin/sh
+symlink usr/bin/sh target=ksh93
+linkdel sbin/sh
+symlink sbin/sh target=../usr/bin/ksh93
